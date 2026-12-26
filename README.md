@@ -2,7 +2,15 @@
 
 You're a robot in a wild valley. Walk around, meet the animals, and build your own houses out of concrete domes. There are no goals and no enemies. This is an early test version, so some things are unfinished or can break.
 
-**[Download Robojunk.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk.zip)** (1.08 GB)
+**[Download Robojunk.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk.zip)** (1.08 GB) · **Version 0.20.7, updated December 26, 2026**
+
+## New in this version
+
+- Second and third floors inside a dome: click the points the floor should reach
+- Stairs inside, straight or curved, that you can turn and bend
+- Houses in the trees, and rooms dug into a hill
+- Tunnels between domes with windows in them, and real doors that open and close
+- A backpack on every robot, and headlights with a low and a high beam (**F**)
 
 ## How to start
 
@@ -32,4 +40,4 @@ If the game runs slowly, press **Esc**, open **Options** and choose **Low** unde
 
 ## Check your download
 
-SHA-256 of Robojunk.zip: `b242557b1b81fc6e0e6e92cb0befbb35dae798900c73689170fefb523dc013bf`
+SHA-256 of Robojunk.zip: `7d789dca43ddcea16ce7b8c8fd3066b3b86731ccce795f567fabd123f0e90b64`
