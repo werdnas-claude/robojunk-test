@@ -9,6 +9,9 @@ You're a robot in a wild valley. Walk around, meet the animals, and build your o
 1. Download the zip. Right-click it, choose **Extract All**, and pick a folder. Don't start the game from inside the zip.
 2. Open the new folder and double-click **Evergreen.exe**. That's the game.
 3. Windows may show a blue window: "Windows protected your PC". The game has no paid publisher signature yet, so Windows doesn't know who made it. If you downloaded it from this page and want to run it, click **More info**, then **Run anyway**.
+
+   If you see "Couldn't start ..." with "CreateProcess() returned 11c7", Windows' Smart App Control is blocking the game because it isn't signed yet. There's no button to get past it. Please leave the protection on and let us know. You can check whether it's on before you download: Windows Security > App & browser control > Smart App Control settings.
+
 4. If Windows says a file such as VCRUNTIME or MSVCP is missing, look in **READ ME.txt** in the folder. It names the one file to run first.
 5. The first start takes longer. Turn the globe with the mouse, click a marked valley and arrive there.
 
