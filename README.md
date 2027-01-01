@@ -2,14 +2,22 @@
 
 You're a robot in the wild. Walk around, meet the animals, build your own houses, and climb into a giant robot. There are no goals, and nothing is out to get you. You play alone in this version. It's an early test, so some things are unfinished or can break.
 
-**Version 0.23.49, updated January 1, 2027.** This time there are two downloads:
+**Version 0.23.50, updated January 1, 2027.** This time there are two downloads:
 
 1. **[Download Robojunk.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk.zip)** (1.3 GB): the game, with three green valleys.
 2. **[Download Robojunk-more-places.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk-more-places.zip)** (1.2 GB): six more places. The redwoods, the Black Forest, Nevada, Florida, Siberia and Bora Bora.
 
-The game also runs with the first one alone. You can add the second one later.
+Both links start the download straight away. You don't need a GitHub account. The game also runs with the first one alone, and you can add the second one later.
 
-**Played version 0.23.30?** Your homes come along. If one is in Nevada, Florida, Siberia or Bora Bora, get both downloads. Before you start, delete the old zip and the old **Robojunk** folder. Your homes aren't stored in there. Once you've built in the new version, don't go back to the old one.
+**Played an earlier version?** Your homes come along. If one is in Nevada, Florida, Siberia or Bora Bora, get both downloads. Before you start, delete the old zip and the old **Robojunk** folder. Your homes aren't stored in there. Once you've built in the new version, don't go back to the old one.
+
+## Fixed since version 0.23.49
+
+- **Your robot stays solid.** It no longer flickers while it gets into a bed.
+- **E means what you think.** Standing in front of a big gun or a lamp, you get that one, not the bush beside it.
+- **Tree houses.** A redwood's branches no longer grow through your room, and the view from above shows houses high up in a tree.
+- **Decks.** Pieces of railing no longer stay behind where you add a floor. At a tree house, curved floors snap to the outside of its deck. A wall can stand across a deck when a floor lies beside it.
+- **Stairs.** The odd round plate at the top of some stairs is gone.
 
 ## New since version 0.23.30
 
@@ -62,8 +70,8 @@ If the game runs slowly or stutters, press **Esc**, open **Options** and choose 
 
 ## Check your downloads
 
-- SHA-256 of Robojunk.zip: `5dcccb59e9be3c91a0761b9fbb6384de2740b0fd5c638f1eea6329647cf133c5`
-- SHA-256 of Robojunk-more-places.zip: `4d65ddfa24b0446c00f2551aa5cdccf1fc9c98de0ef33686599f96763a2d3e13`
+- SHA-256 of Robojunk.zip: `4687547ed1793a2cb1aa9c2d17c0ebee233e8150bebf2b7e14cb9b4242a9cf0f`
+- SHA-256 of Robojunk-more-places.zip: `d48e0bdb9b7c59f5fbaa1c8397106ff4e359b19ba02ec745a9f5d40100895505`
 
 ## Credits
 
