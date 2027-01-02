@@ -2,37 +2,36 @@
 
 You're a robot in the wild. Walk around, meet the animals, build your own houses, and climb into a giant robot. There are no goals, and nothing is out to get you. You play alone in this version. It's an early test, so some things are unfinished or can break.
 
-**Version 0.23.50, updated January 1, 2027.** This time there are two downloads:
+**Version 0.23.55, updated January 1, 2027.** This time there are two downloads:
 
-1. **[Download Robojunk.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk.zip)** (1.3 GB): the game, with three green valleys.
-2. **[Download Robojunk-more-places.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk-more-places.zip)** (1.2 GB): six more places. The redwoods, the Black Forest, Nevada, Florida, Siberia and Bora Bora.
+1. **[Download Robojunk.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk.zip)** (1.5 GB): the game, with three green valleys.
+2. **[Download Robojunk-more-places.zip](https://github.com/werdnas-claude/robojunk-test/releases/latest/download/Robojunk-more-places.zip)** (1.4 GB): eight more places. The redwoods, the Black Forest, Nevada, Florida, Siberia, Bora Bora, Iceland and the safari.
 
 Both links start the download straight away. You don't need a GitHub account. The game also runs with the first one alone, and you can add the second one later.
 
-**Played an earlier version?** Your homes come along. If one is in Nevada, Florida, Siberia or Bora Bora, get both downloads. Before you start, delete the old zip and the old **Robojunk** folder. Your homes aren't stored in there. Once you've built in the new version, don't go back to the old one.
+**Played an earlier version?** Your homes come along. If one isn't in a green valley, get both downloads. Before you start, delete the old zip and the old **Robojunk** folder. Your homes aren't stored in there. Once you've built in the new version, don't go back to the old one.
 
-## Fixed since version 0.23.49
+## New since version 0.23.50
 
-- **Your robot stays solid.** It no longer flickers while it gets into a bed.
-- **E means what you think.** Standing in front of a big gun or a lamp, you get that one, not the bush beside it.
-- **Tree houses.** A redwood's branches no longer grow through your room, and the view from above shows houses high up in a tree.
-- **Decks.** Pieces of railing no longer stay behind where you add a floor. At a tree house, curved floors snap to the outside of its deck. A wall can stand across a deck when a floor lies beside it.
-- **Stairs.** The odd round plate at the top of some stairs is gone.
+- **Iceland.** A black beach on the south coast, with basalt columns, green slopes and far mountains. No animals live there yet.
+- **A safari.** A river in the African savanna, with elephants, zebras and lions.
+- **Waves that come in sets.** Most are small, now and then a big one runs up the beach, and the wet sand shines after it. You see them on every graphics level but Low.
+- **The sound of the sea.** Real recordings, soft at a calm shore and loud in a storm.
+- **Wind in the tree houses.** The higher you build, the more you hear the wind and the creaking wood. Inside a closed house it gets quieter.
+- **Clear glass.** You can see right through your windows now. On High and Epic they mirror the trees and the clouds.
+- **Rain and snow on your house.** Concrete and walkways get wet and white again. That was missing in the last versions.
+- **Your robot has a face.** It blinks, moves its brows and looks at animals near it.
+- **Your robot feels more alive.** It flinches at a blast, reacts to the weather, gets tired and puts its hands on walls.
+- **Safer saves.** If the game is cut off during your very first save at a place, you can go on building there and it gets saved again.
+- **Building.** A tree house can have more than one set of stairs, and its trunk no longer sways in the room. You can't slip into the corner at the top of curved stairs any more. Walls across a deck stand straight, need no floor beside them, and reach the dome.
 
-## New since version 0.23.30
+## More you can do
 
-- **Two new places.** The California redwoods, giant trees beside a rough sea, and the Black Forest in Germany, with dark firs around a mountain lake.
-- **Animals with a mind of their own.** Elk and deer keep together, rest and lie down, and watch out for you. A bear warns you before it gets serious, so back off slowly. Elk, deer and bears also have new bodies and real voices.
-- **Finer guns.** All 13 were rebuilt in more detail. Your robot carries the chosen one on its body and draws it with **5**.
-- **Houses over the water.** Build a deck on posts in a lake or the sea, and put your house on it. It works on land, too.
-- **Ladders.** Hang one from the edge of a deck, a floor or a flat roof, and climb it, even straight out of the water.
-- **Building fits together better.** Lay a floor or a roof partly over another one, and only the gap gets filled. Wide openings get steps that you pull wider with two yellow balls. Stairs reach across a gap, and there are columns for porches and halls. Floors line up with the sides of straight stairs, and more pieces fit inside a dome.
-- **A couch for round walls.** Hold it against the wall of a dome, and it bends along. Pull its glowing balls into the room for an L or a U.
-- **Lie down in a bed.** Look at one and press **E**. After a moment your robot relaxes.
-- **Climb sideways** on walls with hands and feet, and around corners.
-- **Smoother saving.** The short stops while the game saves are gone on the laptop we measured.
-- **Bigger splashes.** Whatever falls into water makes one now, from your robot to a drone you shot down.
-- **Some danger, if you want it.** It's off at the start, and you switch it on yourself. See "Good to know" below.
+- Build over the water on decks with posts, and hang ladders from any deck, floor or flat roof.
+- Lie down in a bed with **E**, and pull a couch along the round wall of a dome.
+- Climb walls and trees, ride an elk, or get into a giant.
+- Watch the animals. A bear warns you before it gets serious, so back off slowly.
+- Draw one of 13 guns with **5**, and shoot at targets or practice drones.
 
 ## How to start
 
@@ -55,7 +54,7 @@ Both links start the download straight away. You don't need a GitHub account. Th
 - Windows 10 or 11, 64-bit
 - A graphics card made for games, with DirectX 12 and up-to-date drivers
 - 16 GB of memory
-- About 2.7 GB of free space for both unpacked folders, plus 2.6 GB for the two zips until you delete them
+- About 3.1 GB of free space for both unpacked folders, plus 3.0 GB for the two zips until you delete them
 
 If the game runs slowly or stutters, press **Esc**, open **Options** and choose **Low** or **Medium** under Graphics preset.
 
@@ -63,28 +62,33 @@ If the game runs slowly or stutters, press **Esc**, open **Options** and choose 
 
 - At the start nothing can hurt you. Under **Esc**, **Rules** you can change that: **Can animals hurt you?** lets a bear or an elk knock you down if you ignore its warnings. With **Can friends fight each other?** your own rocket can hurt you too, even when you play alone.
 - Your weapons only hurt targets and practice drones. Animals and houses can't be hurt.
-- The trees and the ground change with the season only in Evergreen Valley so far.
+- Trees and ground don't change with the seasons everywhere yet.
 - Houses have no built-in lights. At night, press **F** for your robot's lights, or put up a lamp.
 - All keys are in **READ ME.txt**, and in the game under **Esc**, **How to play**.
 - Your houses are saved on your own PC. Houses from this version may not work in a later one.
 
 ## Check your downloads
 
-- SHA-256 of Robojunk.zip: `4687547ed1793a2cb1aa9c2d17c0ebee233e8150bebf2b7e14cb9b4242a9cf0f`
-- SHA-256 of Robojunk-more-places.zip: `d48e0bdb9b7c59f5fbaa1c8397106ff4e359b19ba02ec745a9f5d40100895505`
+- SHA-256 of Robojunk.zip: `b24c623dfc79d71c9f388ac24a34a7c3cb1487c91f109988bd272425de4e3de6`
+- SHA-256 of Robojunk-more-places.zip: `29fd7d386a47bb84ca6be129d040983abf7491c7efda02b19a4339edfec844cb`
 
 ## Credits
 
 The game shows these under **Esc**, **Credits**.
 
 - **Land of Nevada and Florida:** United States 3DEP terrain data courtesy of the U.S. Geological Survey, through Terrain Tiles (Mapzen, Tilezen).
-- **Land of Siberia:** ArcticDEM Mosaics, Version 4.1. Porter, C., Howat, I., Noh, M.J., et al., 2023, Harvard Dataverse, https://doi.org/10.7910/DVN/3VDC4W. DEMs created by the Polar Geospatial Center, University of Minnesota, from Maxar (now Vantor) imagery and provided under NSF-OPP awards 1043681, 1559691, 1542736, 1810976 and 2129685. Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for the game.
+- **Land of Siberia and Iceland:** ArcticDEM Mosaics, Version 4.1. Porter, C., Howat, I., Noh, M.J., et al., 2023, Harvard Dataverse, https://doi.org/10.7910/DVN/3VDC4W. DEMs created by the Polar Geospatial Center, University of Minnesota, from Maxar (now Vantor) imagery and provided under NSF-OPP awards 1043681, 1559691, 1542736, 1810976 and 2129685. Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for the game.
 - **Land of Bora Bora:** Shom-SAU, 2015, version of June 30, 2016. http://dx.doi.org/10.17183/LIDAR_POLYNESIE_BOR_V20160630. Licence Ouverte / Open Licence 2.0 (Etalab). Changed for the game.
 - **Land of the California Redwoods:** U.S. Geological Survey, 3D Elevation Program. Sea floor: USGS CoNED topobathymetric model of Northern California, 2020, through NOAA Office for Coastal Management.
 - **Land of the Black Forest:** Datenquelle: LGL, www.lgl-bw.de, dl-de/by-2-0 (https://www.govdata.de/dl-de/by-2-0). Changed for the game.
+- **Land of the African Safari:** Kruger National Park survey, September and October 2018, https://doi.org/10.5285/deab4235f1ef4cd79b73d0cbf2655bd7, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Contains modified Copernicus Sentinel data 2023 and 2024. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Changed for the game.
+- **Land of Iceland:** Land beyond the map: contains modified Copernicus Sentinel data 2020 to 2026. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Changed for the game.
 - **Pictures:** Ground: Poly Haven, polyhaven.com (CC0). Planets: NASA.
 - **Nature sounds:** Animal, stream and wind recordings: National Park Service.
+- **Nature sounds:** Wind and creaking trees: Piotrek Zyla, mike and Peter Cusack, radio aporee, public domain.
 - **Deer calls:** White-tailed deer, iNaturalist observations: Guy Babineau, https://www.inaturalist.org/observations/71396093; Mary Krieger, https://www.inaturalist.org/observations/294229590; Thomas J Nolan, https://www.inaturalist.org/observations/376669369. All CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for the game.
+- **The sea:** High waves and storm waves: Vincent Duseigne, radio aporee, https://archive.org/details/aporee_40215_45928 and https://archive.org/details/aporee_40307_46036. Both CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Changed for the game. Calm cove, with thanks: amelie, radio aporee.
+- **Elephant calls:** Wild African elephants, Samburu, Kenya: Tuoichen, https://www.inaturalist.org/observations/48825579, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for the game.
 - **Sound of a hit:** "Blast.wav" by Benboncan, https://freesound.org/s/73005/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for the game.
 - **Sound of a hit:** "bulletimpact_wood1.wav" by NoiseCollector, https://freesound.org/s/237448/, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Changed for the game.
 - **Sound of a hit:** "bulletimpact_wood2.wav" by NoiseCollector, https://freesound.org/s/237447/, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Changed for the game.
